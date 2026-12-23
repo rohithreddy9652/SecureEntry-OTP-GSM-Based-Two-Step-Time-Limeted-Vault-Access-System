@@ -244,7 +244,7 @@ Exact GSM modem, motor driver and power supply models depend on the physical har
 
 ---
 
-## 🏗️ Block diagram 
+## 🏗️ system Architecture 
 
 ```mermaid
 flowchart TD
